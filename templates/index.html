@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="hero">
+    <div class="hero-content">
+        <h1>Your Home Services, <br><span class="highlight">Just a Click Away.</span></h1>
+        <p>Book professional cleaners, cooks, electricians, and plumbers instantly.</p>
+        <div class="hero-buttons">
+            <a href="{{ url_for('services') }}" class="btn-primary btn-large">Book a Service</a>
+            <a href="{{ url_for('register') }}" class="btn-secondary btn-large">Join Now</a>
+        </div>
+    </div>
+    <div class="hero-image-placeholder">
+        <!-- Add a beautiful hero graphic or CSS shape here -->
+        <div class="glass-card mockup-card">
+            <i class="fas fa-shield-alt icon-large"></i>
+            <h3>Verified Professionals</h3>
+            <p>100% Satisfaction Guarantee</p>
+        </div>
+    </div>
+</div>
+
+<div class="features">
+    <div class="feature-card">
+        <i class="fas fa-bolt"></i>
+        <h3>Instant Booking</h3>
+        <p>Book your required service in under 2 minutes.</p>
+    </div>
+    <div class="feature-card">
+        <i class="fas fa-microphone"></i>
+        <h3>Voice Search</h3>
+        <p>Click the mic and say "I need a plumber".</p>
+    </div>
+    <div class="feature-card">
+        <i class="fas fa-star"></i>
+        <h3>Top Quality</h3>
+        <p>Highly rated professionals at your doorstep.</p>
+    </div>
+</div>
+{% endblock %}

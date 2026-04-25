@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="page-header">
+    <h2>Our Services</h2>
+    <p>Select a service to book a professional.</p>
+</div>
+
+<div class="services-grid">
+    {% for service in services %}
+    <div class="service-card glass-card" data-service-name="{{ service.name.lower() }}">
+        <div class="service-image" style="background-image: url('{{ url_for('static', filename='images/' + service.image) }}');"></div>
+        <div class="service-details">
+            <h3>{{ service.name }}</h3>
+            <p>{{ service.description }}</p>
+            <div class="service-meta">
+                <span class="price">{{ service.price }}</span>
+                <a href="{{ url_for('booking', service_id=service.id) }}" class="btn-primary">Book Now</a>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}
